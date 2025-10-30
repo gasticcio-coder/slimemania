@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Prenota il tuo slime</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <h1>Prenotazione Slime</h1>
+  </header>
+
+  <section class="form-section">
+    <form>
+      <label for="nome">Nome e Cognome:</label>
+      <input type="text" id="nome" name="nome" required />
+
+      <label for="email">Email:</label>
+      <input type="email" id="email" name="email" required />
+
+      <label for="slime">Tipo di Slime:</label>
+      <select id="slime" name="slime">
+        <option value="crunchy">Crunchy</option>
+        <option value="fluffy">Fluffy</option>
+        <option value="butter">Butter</option>
+        <option value="glossy">Glossy</option>
+      </select>
+
+      <label for="profumo">Profumo:</label>
+      <select id="profumo" name="profumo">
+        <option value="fragola">Fragola</option>
+        <option value="menta">Menta</option>
+        <option value="vaniglia">Vaniglia</option>
+      </select>
+
+      <label for="texture">Texture:</label>
+      <select id="texture" name="texture">
+        <option value="croccante">Croccante</option>
+        <option value="morbida">Morbida</option>
+        <option value="burrosa">Burrosa</option>
+      </select>
+
+      <label for="accessori">Accessori:</label>
+      <input type="checkbox" name="accessori" value="glitter" /> Glitter
+      <input type="checkbox" name="accessori" value="charms" /> Charms
+      <input type="checkbox" name="accessori" value="perline" /> Perline
+
+      <label for="data">Data di consegna:</label>
+      <input type="date" id="data" name="data" required />
+
+      <button type="submit" class="btn">Prenota</button>
+    </form>
+  </section>
+</body>
+</html>
